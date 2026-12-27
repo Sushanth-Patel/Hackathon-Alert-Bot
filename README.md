@@ -85,8 +85,8 @@ From here it runs automatically, twice a day.
 ## ◈ LOCAL MODE
 
 ```bash
-git clone https://github.com/<your-username>/hackathon-alert-automation.git
-cd hackathon-alert-automation
+git clone https://github.com/Sushanth-Patel/Hackathon-Alert-Bot.git
+cd Hackathon-Alert-Bot
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -148,3 +148,9 @@ hackathon-alert-automation/
 `HACKATHON ALERT AUTOMATION` · Built for B.Tech students in Hyderabad
 
 </div>
+
+---
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
